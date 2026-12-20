@@ -1,1 +1,82 @@
 
+{
+  "version": 1,
+  "enabled": true,
+  "id": "mdWishBanner",
+  "mode": "native_animated_wish",
+  "layout": {
+    "height_px": 206,
+    "border_radius_px": 14,
+    "margin_top_px": 10,
+    "margin_bottom_px": 14,
+    "bg_gradient": ["#ff6b8b", "#ff9f43", "#feca57", "#1dd1a1", "#54a0ff", "#a55eea"],
+    "bg_animation_sec": 8
+  },
+  "images": {
+    "left_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6qoSEH_qCZl74Kub9Ql-EsoAhmnLJBX_FEPtjvAyJ-H3YHE5ayv_6WXvExhBe13CSy3f9vYAyoAzXfrGdUk4X02EirPMamKjrjMzef-Ub2lKww7jwUyp91xECKu_46v1vVjFIF6kIuPsiq1IX3OHerhIe2CZ1A4XDOCRG_HbKZIMc20CBHncpd2zrPWVV/s268/1000438891.png",
+    "right_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSM6H9mUbq_h2M_dt5FFlgy09ag15-OprCaHBX1dM1DPFHyQYvJHBB4Ajh6YXUD_jf64C4pJrgenEqF2MYSptOey4xaLVTkcPHVSzJFCjq8iv-RJ5QP678ZnTYAz8JOVU3v62KYoaTu3nvGdeW1zvvo9NGJFk8ugzRMB5klv_ExBQuspMwMkmezddWsIf9/s262/1000438893.png",
+    "height_px": 112,
+    "left_rest_px": 12,
+    "right_rest_px": 12,
+    "left_meet_percent": 27,
+    "right_meet_percent": 27,
+    "alt": "शुभकामना"
+  },
+  "animation": {
+    "loop_duration_ms": 6500,
+    "images_meet": {
+      "delay_ms": 250,
+      "duration_ms": 750,
+      "scale": 1.04
+    },
+    "dual_star_arc": {
+      "enabled": true,
+      "delay_ms": 850,
+      "duration_ms": 1500,
+      "apex_offset_y_px": -96,
+      "start_offset_y_px": -22,
+      "star_size_px": 34,
+      "star_scale": 1.2,
+      "left_color": "#ffffff",
+      "right_color": "#fff394",
+      "trail": {
+        "enabled": true,
+        "interval_ms": 32,
+        "size_px": 11,
+        "left_color": "#ffd23f",
+        "right_color": "#ff85a1",
+        "fade_ms": 380
+      }
+    },
+    "images_apart": {
+      "delay_ms": 2350,
+      "duration_ms": 1350,
+      "scale": 0.96
+    },
+    "rings": {
+      "enabled": true,
+      "duration_sec": 4.2,
+      "start_scale": 0.35,
+      "end_scale": 4.2,
+      "stroke_width_px": 10,
+      "colors": ["#ffd23f", "#ff477e", "#00bbf9", "#00f5d4", "#ff9f1c", "#c77dff"],
+      "delays_sec": [0, 0.7, 1.4, 2.1, 2.8, 3.5]
+    },
+    "text": {
+      "show_delay_ms": 2350,
+      "subheading_delay_ms": 140,
+      "cta_delay_ms": 260,
+      "hide_delay_ms": 5650,
+      "fade_duration_ms": 450
+    }
+  },
+  "content": {
+    "heading": "विवाह पंचमी",
+    "heading_size_sp": 25,
+    "subheading": "के हार्दिक शुभकामना",
+    "subheading_size_sp": 17,
+    "cta_text": "बेसी देखु »",
+    "cta_url": "https://mithiladharohar.blogspot.com/2026/12/maithili-ram-sita-vivah-geet-lyrics.html",
+    "cta_bg": "#CC7F1D1D"
+  }
+}
