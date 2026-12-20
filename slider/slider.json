@@ -1,1 +1,48 @@
 
+{
+  "version": 1,
+  "enabled": true,
+  "id": "mdHsSlider",
+  "layout": {
+    "height_px": 196,
+    "border_radius_px": 14,
+    "auto_play_ms": 2500,
+    "transition_ms": 450,
+    "show_dots": true
+  },
+  "slides": [
+    {
+      "id": "slide-1",
+      "badge": "आगामी त्यौहार",
+      "title": "विवाह पँचमी: 2026",
+      "subtitle": "राम सीता विवाह गीत लिरिक्स",
+      "cta_text": "बेसी पढ़ो »",
+      "url": "https://mithiladharohar.blogspot.com/2026/12/maithili-ram-sita-vivah-geet-lyrics.html",
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFe62bfTq2KLY4SssijFgNx46eW-70VUjunR1YotqOAbxyt7DoGoPosixMfveQ2S0jum7nLPDZVRCbWVkK2-rK2kzFtOfMFCi5-mYgb1v7gD7jduVS9t07FFBOKxP8fE6uIGiB8JB36aXM_Wr2DnWFKXuOOl2P7wAUnmN9i8Z_RDEkMgZzJsm5QKdXBvBV/s145/1000453468.webp",
+      "alt": "विवाह पँचमी",
+      "bg_gradient": "linear-gradient(135deg, #800000, #d9480f)"
+    },
+    {
+      "id": "slide-2",
+      "badge": "आगामी त्यौहार",
+      "title": "बसंत पंचमी, सरस्वती पूजा: 2027",
+      "subtitle": "पूजा विधि और मंत्र",
+      "cta_text": "बेसी पढ़ो »",
+      "url": "https://mithiladharohar.blogspot.com/2022/01/saraswati-puja-vidhi.html",
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD151Of_EgHyf2DOiCDSa7imn2cPPeIm8AtPmDsx3nI-9nFIAz8Rc_Lpqzksv_YBHacUr8VA8AH-OO31JCrcgAM28Q0KL7wklQD1FRzbI_No0ZQMNqeiz54-36lq21EHexfFV4Faxn1n5jbf6MkHAtcPHFPX6o5KQ1DlHxJy5BfGyLCAvxkiadGL8AtxuT/s164/1000453470.png",
+      "alt": "बसंत पंचमी",
+      "bg_gradient": "linear-gradient(135deg, #5f27cd, #ee5253)"
+    },
+    {
+      "id": "slide-3",
+      "badge": "पंचांग",
+      "title": "मैथिली पंचांग 2026 - 2027",
+      "subtitle": "पंचांग, शुभ मुहूर्त और PDF",
+      "cta_text": "बेसी पढ़ो »",
+      "url": "https://mithiladharohar.blogspot.com/2026/04/mithila-panchang-calendar-2027.html",
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJnuqzAc2bpfrptKYX_yunZIvVAlo169AhlUYmJNM7O6npAI1NbQJhyGwa5-t10zH98ce6jQ7ptzmpanZb5YRa7Gt9beMEH05CexzMbHBJc8fLS_KNYWPNNPU7oMVoqM-0AJFY7CDxmYXVE1gRtB_Q4z42e2y6HoDUmn0bADlWLrV0HZcBC0uUklgpW4np/s150/1000438600.png",
+      "alt": "मैथिली पंचांग",
+      "bg_gradient": "linear-gradient(135deg, #0984e3, #00b894)"
+    }
+  ]
+}
