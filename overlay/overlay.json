@@ -1,54 +1,33 @@
 {
-  "version": 3,
+  "version": 4,
   "enabled": true,
-  "campaign_id": "new_year_2027_burst_test_v3",
+  "campaign_id": "new_year_2027_clean_v4",
   "start_date": "2026-12-20",
   "end_date": "2027-01-15",
   "trigger": {
     "auto_play_on_first_open": true,
     "frequency": "once_per_session",
     "replay_badge_enabled": true,
+    "replay_badge_after_anim_only": true,
     "replay_badge_position": "logo_anchor",
-    "replay_badge_label": "2027"
+    "replay_badge_label": "2027",
+    "replay_badge_style": {
+      "bg_color": "#FFF6D6",
+      "text_color": "#1F2937",
+      "border_color": "#F59E0B"
+    }
   },
   "banner": {
+    "mode": "frameless_text",
     "title": "नया साल की हार्दिक शुभकामना",
-    "subtitle": "Happy New Year 2027 • मिथिला धरोहर",
-    "image_url": "",
-    "duration_ms": 4200
+    "subtitle": "Happy New Year 2027",
+    "duration_ms": 2800
   },
   "motion": {
-    "preset": "bottom_edge_burst_to_top",
+    "preset": "celebration_burst_fade",
     "path": "bottom_edge_to_center_burst_then_top",
-    "overlay_anchor": "center",
-    "sequence": [
-      {
-        "stage": "bottom_edge_crawl",
-        "start_ms": 0,
-        "duration_ms": 950,
-        "edge": "bottom_nav_top_border",
-        "direction": "edges_to_center"
-      },
-      {
-        "stage": "center_confetti_burst",
-        "start_ms": 950,
-        "duration_ms": 900,
-        "anchor": "center",
-        "particle_count": 36,
-        "spread_dp": 150
-      },
-      {
-        "stage": "banner_rise_top",
-        "start_ms": 1450,
-        "duration_ms": 2350,
-        "from_anchor": "center",
-        "to_anchor": "top_right_below_header",
-        "float_amplitude_px": 10
-      }
-    ],
-    "tilt_deg": 8,
-    "depth_shadow": true,
-    "touch_passthrough": true,
-    "colors": ["#ff477e", "#ffd23f", "#00bbf9", "#00f5d4", "#a55eea", "#ff9f43"]
+    "colors": ["#FFD23F", "#FF477E", "#00BBF9", "#00F5D4", "#A855F7", "#FFFFFF"],
+    "depth_shadow": false,
+    "touch_passthrough": true
   }
 }
