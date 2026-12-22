@@ -1,20 +1,26 @@
-मिथिला धरोहर ऐप की होम स्क्रीन पर GitHub Raw JSON से चलने वाला Festival Overlay जोड़ें:
-https://raw.githubusercontent.com/mithiladharohar/mithiladharohar-app-wish-slider/main/overlay/overlay.json
-
-नियम:
-1. Auto-play (पहली बार खोलने पर):
-   - यदि enabled: true हो और आज की तारीख start_date–end_date के बीच हो, तो campaign_id के आधार पर पहली बार ऐप खुलने पर अपने आप रंग-बिरंगे कन्फ़ेटी/रिबन मोशन के साथ "नव वर्ष की हार्दिक शुभकामना" (banner.title / subtitle) का हल्का एनिमेशन चलाएँ।
-   - frequency (जैसे once_per_install) को लोकल prefs में सेव रखें ताकि हर बार खोलने पर ज़बरदस्ती न चले।
-
-2. Replay Badge (कोने में छोटा बटन):
-   - जब तक overlay.json मौजूद और enabled: true रहे (और तारीख वैध हो), स्क्रीन के एक कोने में छोटा replay_badge दिखे।
-   - उस पर क्लिक करने पर एनिमेशन दोबारा प्ले हो।
-
-3. Zero-Fallback & Hide:
-   - overlay के लिए कोई ब्लॉगर फ़ॉलबैक न हो।
-   - JSON फ़ेल हो, खाली हो, enabled: false हो, या तारीख बाहर हो, तो auto-play और replay_badge दोनों को 0px/रेंडर न करें।
-
-4. Safety & Existing App:
-   - एनिमेशन के दौरान touch events ब्लॉक न हों (touch_passthrough), 3D/depth लुक हल्का रहे, और मौजूदा wish/slider, 4-बॉक्स कार्ड, नेविगेशन व MithilaPerf लॉग में कोई बदलाव न करें।
-
-अंत में 3–5 लाइनों में बताएं कि किन फ़ाइलों में क्या बदला।
+{
+  "version": 1,
+  "enabled": true,
+  "campaign_id": "new_year_2027",
+  "start_date": "2026-12-25",
+  "end_date": "2027-01-10",
+  "trigger": {
+    "auto_play_on_first_open": true,
+    "frequency": "once_per_install",
+    "replay_badge_enabled": true,
+    "replay_badge_position": "top_right_below_header",
+    "replay_badge_label": "2027"
+  },
+  "banner": {
+    "title": "नव वर्ष की हार्दिक शुभकामना",
+    "subtitle": "मिथिला धरोहर परिवारक संग मंगलमय 2027",
+    "image_url": "https://blogger.googleusercontent.com/img/b/.../w480/new_year_2027.webp",
+    "duration_ms": 3800
+  },
+  "motion": {
+    "preset": "confetti_ribbon_drift",
+    "colors": ["#ff477e", "#ffd23f", "#00bbf9", "#00f5d4", "#a55eea", "#ff9f43"],
+    "depth_shadow": true,
+    "touch_passthrough": true
+  }
+}
